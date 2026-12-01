@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Claude Design ê¢â¬â Curso Zero ao Expert | ARCKHê AI</title>
@@ -12,7 +13,7 @@
       theme: {
         extend: {
           colors: {
-            primary: '#FACC15',
+            primary: '#6C67BD',
             dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
           }
         }
@@ -62,13 +63,13 @@
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
 
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217,119,6,0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217,119,6,0.08); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217,119,6,0.25); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217,119,6,0.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
 
     html:not(.dark) .text-teal-400 { color: #0d9488; }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13,148,136,0.12); }
@@ -82,13 +83,13 @@
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
 
     /* Cores especiais light mode */
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     /* Navbar light mode */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
@@ -96,7 +97,35 @@
     /* IlustraêÂ§êÂ£o hero: blob animado (suave, sem ser "orb IA") */
     @keyframes float-slow { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-12px) rotate(2deg); } }
     .float-slow { animation: float-slow 8s ease-in-out infinite; }
-  </style>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -114,7 +143,7 @@
       </div>
       <div class="flex items-center space-x-1 sm:space-x-2">
         <a href="#trilhas" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-yellow-300">Trilhas</a>
-        <a href="https://github.com/linnoff88-dev/claudedesign" target="_blank" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-yellow-300">GitHub</a>
+        <a href="https://github.com/linnoff88-dev/arckhe-claudedesign" target="_blank" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-yellow-300">GitHub</a>
         <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
           <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg>
           <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
@@ -174,13 +203,13 @@
         </defs>
         <rect x="20" y="20" width="480" height="360" rx="16" fill="url(#bg1)" stroke="#4b5563"/>
         <circle cx="44" cy="44" r="6" fill="#f87171"/>
-        <circle cx="64" cy="44" r="6" fill="#fbbf24"/>
+        <circle cx="64" cy="44" r="6" fill="#AA85B1"/>
         <circle cx="84" cy="44" r="6" fill="#34d399"/>
         <rect x="40" y="72" width="220" height="280" rx="10" fill="#111827" stroke="#374151"/>
         <rect x="54" y="92" width="180" height="14" rx="4" fill="#374151"/>
         <rect x="54" y="118" width="150" height="10" rx="3" fill="#1f2937"/>
         <rect x="54" y="138" width="190" height="10" rx="3" fill="#1f2937"/>
-        <rect x="54" y="170" width="90" height="28" rx="6" fill="#facc15"/>
+        <rect x="54" y="170" width="90" height="28" rx="6" fill="#6c67bd"/>
         <text x="99" y="189" text-anchor="middle" font-family="Inter" font-size="12" font-weight="700" fill="#111827">Prompt</text>
         <rect x="54" y="210" width="180" height="120" rx="8" fill="#1f2937" stroke="#374151"/>
         <circle cx="64" cy="220" r="2" fill="#34d399"/>
@@ -316,7 +345,7 @@
 <footer class="border-t border-dark-600 py-10 mt-8">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
     <p class="mb-2">Claude Design Course êÂ· ARCKHê AI êÂ· 2026</p>
-    <p>ConteêÂºdo didêÂ¡tico open-source em <a href="https://github.com/linnoff88-dev/claudedesign" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/linnoff88-dev/claudedesign</a></p>
+    <p>ConteêÂºdo didêÂ¡tico open-source em <a href="https://github.com/linnoff88-dev/arckhe-claudedesign" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/linnoff88-dev/arckhe-claudedesign</a></p>
   </div>
 </footer>
 
