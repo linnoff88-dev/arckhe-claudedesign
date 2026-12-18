@@ -1,4 +1,4 @@
-[![arckhe-claudedesign — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudedesign/)
+[![arckhe-claudedesign — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudedesign/guia/)
 
 # Claude Design — Curso do Zero ao Expert
 
